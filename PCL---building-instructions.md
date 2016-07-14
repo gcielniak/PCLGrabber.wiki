@@ -1,5 +1,12 @@
 ## PCL on Windows
- * Windows 8.1, VS 2013, CMake 3.2.2
+ * Windows 10, VS 2015, CMake 3.6.0
+ * CUDA Toolkit 8.0 (compatible with VS2015)
+ * OpenNI 1.5.4.0 (part of [OpenNI_NITE_Installer-win64-0.27.zip](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/simple-openni/OpenNI_NITE_Installer-win64-0.27.zip)) and OpenNI2 ([2.2](http://com.occipital.openni.s3.amazonaws.com/OpenNI-Windows-x64-2.2.0.33.zip))
+ * Boost library (1.61.0)
+   * Download and install the [pre-built binaries](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-64.exe/download). Add the following variables to the Advanced System Settings (Search/Advanced System Settings/Environment Variables.../System Variables/New...): `BOOST_INCLUDEDIR=your_path\boost_1_61_0`, and `BOOST_LIBRARYDIR=your_path\boost_1_61_0\lib64-msvc-14.0`. 
+
+## PCL on Windows - old
+ * Windows 8, VS 2013, CMake 3.5.0
  * CUDA Toolkit 7.0
  * OpenNI (1.3.2.1) and OpenNI2 (2.2)
  * Boost library (1.58.0)
@@ -27,8 +34,9 @@
    * open `pcl/build/PCL.sln` in the admin mode, change the configuration to Release, build (BUILD_ALL) and install (INSTALL). The required directory will be located in `c:/Program Files/PCL`.
    * building issues: example_difference_of_normals project, uint in ensenso_grabber.cpp.
 
-### Setup on new Windows
+### Setup on Windows 10
  * Windows 10, VS 2013 Community, CMake 3.3.0, CUDA Toolkit 7.5, OpenNI 1.3.2.1 and OpenNI2 2.2, Boost 1.58.0, Eigen 3.5, Flann (does not require changes to `flann/src/cpp/algorithms/kdtree_cuda_3d_index.h`).
+ * Windows 10, VS 2015, CMake 3.6.0, CUDA Toolkit 8.0 (supports VS2015), OpenNI 1.5.4.0 (part of OpenNI_NITE_Installer-win64-0.27.zip packaged) and OpenNI2 2.2, Boost 1.61.0, Eigen 3.5, Flann (does not require changes to `flann/src/cpp/algorithms/kdtree_cuda_3d_index.h`).
 
 ### Issues with VS2012
  * VTK library (6.2.0)
