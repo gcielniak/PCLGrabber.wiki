@@ -9,7 +9,7 @@
    * open `build/Eigen.sln` and install (right-click on the INSTALL project in the Solution Explorer; you will need to run VS in the admin mode). The required directory will be located in `c:/Program Files/Eigen`. No need to run for `Release` as this is a header-only library. 
  * VTK library (7.0)
    * download [sources](http://www.vtk.org/download/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DCMAKE_DEBUG_POSTFIX=-gd`
-   * open `VTK/build/VTK.sln` in the admin mode, change the configuration to MinSizeRel, build (BUILD_ALL) and install (INSTALL). The required directory will be located in `c:/Program Files/VTK`. Add the following variables to the Advanced System Settings: `VTK_DIR=c:/Program Files/VTK/lib/cmake/vtk-6.2`.
+   * open `build/VTK.sln` in the admin mode, build both Debug and Release configurations and install (INSTALL). The required directory will be located in `c:/Program Files/VTK`. Add the following variables to the Advanced System Settings: `VTK_DIR=c:/Program Files/VTK/lib/cmake/vtk-7.0`.
 
 ## PCL on Windows - old
  * Windows 8, VS 2013, CMake 3.5.0
