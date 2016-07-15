@@ -5,10 +5,10 @@
  * Boost library (1.61.0)
    * Download and install the [pre-built binaries](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-64.exe/download). Add the following variables to the Advanced System Settings (Search/Advanced System Settings/Environment Variables.../System Variables/New...): `BOOST_INCLUDEDIR=your_path\boost_1_61_0`, and `BOOST_LIBRARYDIR=your_path\boost_1_61_0\lib64-msvc-14.0`. 
  * Eigen library (3.2.8)
-   * download [sources](http://eigen.tuxfamily.org/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 12 2013 Win64"`
+   * download [sources](http://eigen.tuxfamily.org/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64"`
    * open `build/Eigen.sln` and install (right-click on the INSTALL project in the Solution Explorer; you will need to run VS in the admin mode). The required directory will be located in `c:/Program Files/Eigen`. No need to run for `Release` as this is a header-only library. 
  * VTK library (7.0)
-   * download [sources](http://www.vtk.org/download/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 12 2013 Win64" -DCMAKE_DEBUG_POSTFIX=-gd`
+   * download [sources](http://www.vtk.org/download/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DCMAKE_DEBUG_POSTFIX=-gd`
    * open `VTK/build/VTK.sln` in the admin mode, change the configuration to MinSizeRel, build (BUILD_ALL) and install (INSTALL). The required directory will be located in `c:/Program Files/VTK`. Add the following variables to the Advanced System Settings: `VTK_DIR=c:/Program Files/VTK/lib/cmake/vtk-6.2`.
 
 ## PCL on Windows - old
