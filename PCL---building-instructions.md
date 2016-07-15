@@ -14,6 +14,17 @@
    * get the latest sources `git clone git://github.com/mariusmuja/flann.git`
    - then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DBUILD_CUDA_LIB=On -DBUILD_MATLAB_BINDINGS=Off -DBUILD_PYTHON_BINDINGS=Off -DBUILD_EXAMPLES=Off -DBUILD_TESTS=Off -DBUILD_DOC=Off`
    - open `flann/build/flann.sln`, build and install Debug and Release configurations. The resulting directory will be located in `c:/Program Files/flann`.
+ * PCL
+   * get the latest sources `git clone https://github.com/PointCloudLibrary/pcl.git`
+   * download sources and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DBUILD_OPENNI2=On -DBUILD_DAVIDSDK=Off`.
+   * OpenNI prevents the newer versions of VS to be used. A quick and dirty trick is to comment out the forward compatibility check in 'OpenNI/Include/XnPlatform.h' file:
+   ```
+		//#if _MSC_VER > 1600 // After MSVC8 (2010)
+		//	#error Xiron Platform Abstraction Layer - Win32 - Microsoft Visual Studio versions above 2010 (10.0) are not supported!
+		//#endif
+   ```
+   * open `pcl/build/PCL.sln` in the admin mode, change the configuration to Release, build (BUILD_ALL) and install (INSTALL). The required directory will be located in `c:/Program Files/PCL`.
+   * building issues: example_difference_of_normals project, uint in ensenso_grabber.cpp.
 
 ## PCL on Windows - old
  * Windows 8, VS 2013, CMake 3.5.0
