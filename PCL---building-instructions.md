@@ -10,6 +10,17 @@
  * VTK library (7.0)
    * download [sources](http://www.vtk.org/download/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DCMAKE_DEBUG_POSTFIX=-gd`
    * open `build/VTK.sln` in the admin mode, build both Debug and Release configurations and install (INSTALL). The required directory will be located in `c:/Program Files/VTK`. Add the following variables to the Advanced System Settings: `VTK_DIR=c:/Program Files/VTK/lib/cmake/vtk-7.0`.
+ * FLANN library
+   * get the latest sources `git clone git://github.com/mariusmuja/flann.git`
+   * remove all entries `-arch=sm13` from `flann/src/cpp/CMakeLists.txt`
+   * add the following code to `flann/src/cpp/algorithms/kdtree_cuda_3d_index.h`
+   ```cpp    
+   #ifdef _WIN32
+   #define WIN32_LEAN_AND_MEAN
+   #endif
+   ```
+   - then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 12 2013 Win64" -DBUILD_CUDA_LIB=On -DBUILD_MATLAB_BINDINGS=Off -DBUILD_PYTHON_BINDINGS=Off -DBUILD_EXAMPLES=Off -DBUILD_TESTS=Off -DBUILD_DOC=Off`
+   - open `flann/build/flann.sln`, change the configuration to MinSizeRel, build and install. The required directory will be located in `c:/Program Files/flann`.
 
 ## PCL on Windows - old
  * Windows 8, VS 2013, CMake 3.5.0
