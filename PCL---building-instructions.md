@@ -14,7 +14,8 @@
  * FLANN library
    * get the latest sources `git clone git://github.com/mariusmuja/flann.git`
    - then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DBUILD_CUDA_LIB=On -DBUILD_MATLAB_BINDINGS=Off -DBUILD_PYTHON_BINDINGS=Off -DBUILD_EXAMPLES=Off -DBUILD_TESTS=Off -DBUILD_DOC=Off`
-   - open `flann/build/flann.sln`, build and install Debug and Release configurations. The resulting directory will be located in `c:/Program Files/flann`.
+   - open `flann/build/flann.sln`, build and install Debug and Release configurations. The resulting directory will be located in `c:/Program Files/flann`
+   * add `C:\Program Files\VTK\bin` to the PATH variable
  * PCL
    * get the latest sources `git clone https://github.com/PointCloudLibrary/pcl.git`
    * download sources and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DBUILD_OPENNI2=On -DBUILD_DAVIDSDK=Off`.
@@ -25,6 +26,7 @@
 		//#endif
    ```
    * open `pcl/build/PCL.sln` in the VS admin mode, build Debug and Release configurations and install (INSTALL). The required directory will be located in `c:/Program Files/PCL`.
+   * add `PCL/bin` folder to the PATH variable
 
 ## Other setups
 ### Windows 8, VS 2013
