@@ -10,6 +10,7 @@
  * VTK library (7.0)
    * download [sources](http://www.vtk.org/download/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DCMAKE_DEBUG_POSTFIX=-gd`
    * open `build/VTK.sln` in the admin mode, build both Debug and Release configurations and install (INSTALL). The resulting directory will be located in `c:/Program Files/VTK`. 
+   * Add the following variables to the Advanced System Settings: `VTK_DIR=c:/Program Files/VTK/lib/cmake/vtk-7.0`.
  * FLANN library
    * get the latest sources `git clone git://github.com/mariusmuja/flann.git`
    - then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DBUILD_CUDA_LIB=On -DBUILD_MATLAB_BINDINGS=Off -DBUILD_PYTHON_BINDINGS=Off -DBUILD_EXAMPLES=Off -DBUILD_TESTS=Off -DBUILD_DOC=Off`
@@ -27,9 +28,7 @@
 
 ## Other setups
 ### Windows 8, VS 2013
- * CMake 3.5.0, CUDA Toolkit 7.0 (compatible with VS2013), OpenNI (1.3.2.1), OpenNI2 (2.2), Boost library (1.58.0)
- * VTK library (6.2.0)
-   * Add the following variables to the Advanced System Settings: `VTK_DIR=c:/Program Files/VTK/lib/cmake/vtk-6.2`.
+ * CMake 3.5.0, CUDA Toolkit 7.0 (compatible with VS2013), OpenNI (1.3.2.1), OpenNI2 (2.2), Boost library (1.58.0), VTK library (6.2.0)
  * FLANN library: 
    * remove all entries `-arch=sm13` from `flann/src/cpp/CMakeLists.txt`
    * add the following code to `flann/src/cpp/algorithms/kdtree_cuda_3d_index.h`
