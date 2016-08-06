@@ -29,6 +29,9 @@
    * add `PCL/bin` folder to the PATH variable
 
 ## Other setups
+### Windows 10, VS 2013
+ * Windows 10, VS 2013 Community, CMake 3.3.0, CUDA Toolkit 7.5, OpenNI 1.3.2.1 and OpenNI2 2.2, Boost 1.58.0, Eigen 3.5, Flann.
+
 ### Windows 8, VS 2013
  * CMake 3.5.0, CUDA Toolkit 7.0 (compatible with VS2013), OpenNI (1.3.2.1), OpenNI2 (2.2), Boost library (1.58.0), VTK library (6.2.0)
  * FLANN library: 
@@ -42,9 +45,6 @@
    * open `flann/build/flann.sln`, change the configuration to Release, build and install. The required directory will be located in `c:/Program Files/flann`.
  * PCL
    * building issues: example_difference_of_normals project, uint in ensenso_grabber.cpp.
-
-### Windows 10, VS 2013
- * Windows 10, VS 2013 Community, CMake 3.3.0, CUDA Toolkit 7.5, OpenNI 1.3.2.1 and OpenNI2 2.2, Boost 1.58.0, Eigen 3.5, Flann (does not require changes to `flann/src/cpp/algorithms/kdtree_cuda_3d_index.h`).
 
 ### VS 2012
  * VTK library (6.2.0)
