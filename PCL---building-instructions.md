@@ -3,8 +3,8 @@
  * CUDA Toolkit 8.0 (compatible with VS2015)
  * OpenNI 1.5.4.0 (part of [OpenNI_NITE_Installer-win64-0.27.zip](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/simple-openni/OpenNI_NITE_Installer-win64-0.27.zip)) and OpenNI2 ([2.2](http://com.occipital.openni.s3.amazonaws.com/OpenNI-Windows-x64-2.2.0.33.zip))
  * Boost library (1.61.0)
-   * Download and install the [pre-built binaries](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-64.exe/download). Add the following variables to the Advanced System Settings (Search/Advanced System Settings/Environment Variables.../System Variables/New...): `BOOST_INCLUDEDIR=your_path\boost_1_61_0`, and `BOOST_LIBRARYDIR=your_path\boost_1_61_0\lib64-msvc-14.0`. 
- * Eigen library (3.2.8)
+   * Download and install the [pre-built binaries](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-64.exe/download). Set the following variables using command line: `setx BOOST_INCLUDEDIR your_path\boost_1_61_0` and `setx BOOST_LIBRARYDIR your_path\boost_1_61_0`;  
+ * Eigen library (3.2.8) 
    * download [sources](http://eigen.tuxfamily.org/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64"`
    * open `build/Eigen.sln` and install (right-click on the INSTALL project in the Solution Explorer; you will need to run VS in the admin mode). The resulting directory will be located in `c:/Program Files/Eigen`. No need to run for `Release` as this is a header-only library. 
  * VTK library (7.0)
