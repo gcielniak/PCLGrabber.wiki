@@ -5,8 +5,9 @@
  * Boost library (1.61.0)
    * Download and install the [pre-built binaries](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-64.exe/download). Set the following variables using command line: `setx BOOST_INCLUDEDIR your_path\boost_1_61_0` and `setx BOOST_LIBRARYDIR your_path\boost_1_61_0`;  
  * Eigen library (3.2.8) 
-   * download [sources](http://eigen.tuxfamily.org/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64"`
-   * open `build/Eigen.sln` and install (right-click on the INSTALL project in the Solution Explorer; you will need to run VS in the admin mode). The resulting directory will be located in `c:/Program Files/Eigen`. No need to run for `Release` as this is a header-only library. 
+   * run `VS2015 Win64 Native Tools Command Promt as an admin user`;
+   * download [sources](http://eigen.tuxfamily.org/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64"`;
+   * run `cmake --build . --target install` to build and install the library.
  * VTK library (7.0)
    * download [sources](http://www.vtk.org/download/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DCMAKE_DEBUG_POSTFIX=-gd`
    * open `build/VTK.sln` in the admin mode, build both Debug and Release configurations and install (INSTALL). The resulting directory will be located in `c:/Program Files/VTK`. 
