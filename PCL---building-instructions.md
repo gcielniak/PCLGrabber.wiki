@@ -28,8 +28,7 @@
 		//#endif
    ```
    * run `cmake --build . --target install` and then `cmake --build . --target install --config release` to build and install the library in both debug and release modes.
-   * update the system path `setx c:/Program Files/PCL/bin`.
-
+   * add `c:/Program Files/PCL/bin` to the system path.
 ## Other setups
 ### Windows 10, VS 2013
  * Windows 10, VS 2013 Community, CMake 3.3.0, CUDA Toolkit 7.5, OpenNI 1.3.2.1 and OpenNI2 2.2, Boost 1.58.0, Eigen 3.5, Flann.
