@@ -10,7 +10,6 @@
  * Eigen library (3.2.8)
    * download [sources](http://eigen.tuxfamily.org/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64"`;
    * run `cmake --build . --target install` to build and install the library.
-   * set the environment variable `setx EIGEN_INCLUDE_DIR "C:\Program Files\Eigen3\include"`
  * VTK library (7.0)
    * download [sources](http://www.vtk.org/download/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DCMAKE_DEBUG_POSTFIX=-gd`;
    * run `cmake --build . --target install` and then `cmake --build . --target install --config release` to build and install the library in both debug and release modes.
