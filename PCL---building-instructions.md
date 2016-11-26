@@ -12,7 +12,7 @@
  * VTK library (7.0)
    * download [sources](http://www.vtk.org/download/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DCMAKE_DEBUG_POSTFIX=-gd`;
    * run `cmake --build . --target install` and then `cmake --build . --target install --config release` to build and install the library in both debug and release modes.
-   * set the environment variables: `setx VTK_DIR c:/Program Files/VTK/lib/cmake/vtk-7.0`;
+   * set the environment variables: `setx VTK_DIR "c:/Program Files/VTK/lib/cmake/vtk-7.0"`;
  * FLANN library
    * get the latest sources `git clone git://github.com/mariusmuja/flann.git`
    - then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DBUILD_CUDA_LIB=On -DBUILD_MATLAB_BINDINGS=Off -DBUILD_PYTHON_BINDINGS=Off -DBUILD_EXAMPLES=Off -DBUILD_TESTS=Off -DBUILD_DOC=Off`
