@@ -2,6 +2,7 @@
  * Windows 10, VS 2015, CMake 3.6.0
  * CUDA Toolkit 8.0 (compatible with VS2015)
  * OpenNI 1.5.4.0 (part of [OpenNI_NITE_Installer-win64-0.27.zip](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/simple-openni/OpenNI_NITE_Installer-win64-0.27.zip)) and OpenNI2 ([2.2](http://com.occipital.openni.s3.amazonaws.com/OpenNI-Windows-x64-2.2.0.33.zip))
+ * Install git;
  * Run `VS2015 Win64 Native Tools Command Prompt` as an admin user and execute all following commands from that prompt.`
  * Boost library (1.61.0)
    * download and install the [pre-built binaries](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-64.exe/download). 
@@ -15,9 +16,8 @@
    * set the environment variables: `setx VTK_DIR "c:/Program Files/VTK/lib/cmake/vtk-7.0"`;
  * FLANN library
    * get the latest sources `git clone git://github.com/mariusmuja/flann.git`
-   - then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DBUILD_CUDA_LIB=On -DBUILD_MATLAB_BINDINGS=Off -DBUILD_PYTHON_BINDINGS=Off -DBUILD_EXAMPLES=Off -DBUILD_TESTS=Off -DBUILD_DOC=Off`
-   - open `flann/build/flann.sln`, build and install Debug and Release configurations. The resulting directory will be located in `c:/Program Files/flann`
-   * add `C:\Program Files\VTK\bin` to the PATH variable
+   * then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DBUILD_CUDA_LIB=On -DBUILD_MATLAB_BINDINGS=Off -DBUILD_PYTHON_BINDINGS=Off -DBUILD_EXAMPLES=Off -DBUILD_TESTS=Off -DBUILD_DOC=Off`
+   * run `cmake --build . --target install` and then `cmake --build . --target install --config release` to build and install the library in both debug and release modes.
  * PCL
    * get the latest sources `git clone https://github.com/PointCloudLibrary/pcl.git`
    * download sources and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DBUILD_OPENNI2=On -DBUILD_DAVIDSDK=Off`.
