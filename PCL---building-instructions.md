@@ -27,8 +27,8 @@
 		//	#error Xiron Platform Abstraction Layer - Win32 - Microsoft Visual Studio versions above 2010 (10.0) are not supported!
 		//#endif
    ```
-   * open `pcl/build/PCL.sln` in the VS admin mode, build Debug and Release configurations and install (INSTALL). The required directory will be located in `c:/Program Files/PCL`.
-   * add `PCL/bin` folder to the PATH variable
+   * run `cmake --build . --target install` and then `cmake --build . --target install --config release` to build and install the library in both debug and release modes.
+   * update the system path `setx c:/Program Files/PCL/bin`.
 
 ## Other setups
 ### Windows 10, VS 2013
