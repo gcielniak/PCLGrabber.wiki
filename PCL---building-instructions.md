@@ -6,7 +6,7 @@
  * Run `VS2015 Win64 Native Tools Command Prompt` as an admin user and execute all following commands from that prompt.`
  * Boost library (1.61.0)
    * download and install the [pre-built binaries](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-64.exe/download). 
-   * set the environment variables: `setx BOOST_INCLUDEDIR your_path\boost_1_61_0` and `setx BOOST_LIBRARYDIR your_path\boost_1_61_0`;  
+   * set the environment variables e.g.: `setx BOOST_INCLUDEDIR C:\local\boost_1_61_0` and `setx BOOST_LIBRARYDIR C:\local\boost_1_61_0\lib64-msvc-14.0`;  
  * Eigen library (3.2.8)
    * download [sources](http://eigen.tuxfamily.org/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64"`;
    * run `cmake --build . --target install` to build and install the library.
