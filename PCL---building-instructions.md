@@ -8,26 +8,28 @@
    * download and install the [pre-built binaries](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-64.exe/download). 
    * set the environment variables e.g.: `setx BOOST_INCLUDEDIR C:\local\boost_1_61_0` and `setx BOOST_LIBRARYDIR C:\local\boost_1_61_0\lib64-msvc-14.0`;  
  * Eigen library (3.2.8)
-   * download [sources](http://eigen.tuxfamily.org/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64"`;
+   * download [sources](http://eigen.tuxfamily.org/);
+   * set up the project `mkdir build & cd build & cmake .. -G "Visual Studio 14 2015 Win64"`;
    * run `cmake --build . --target install` to build and install the library.
  * VTK library (7.0)
-   * download [sources](http://www.vtk.org/download/) and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DCMAKE_DEBUG_POSTFIX=-gd`;
-   * run `cmake --build . --target install` and then `cmake --build . --target install --config release` to build and install the library in both debug and release modes.
+   * download [sources](http://www.vtk.org/download/);
+   * set up the project `mkdir build & cd build & cmake .. -G "Visual Studio 14 2015 Win64" -DCMAKE_DEBUG_POSTFIX=-gd`;
+   * run `cmake --build . --target install & cmake --build . --target install --config release` to build and install the library in both debug and release modes.
    * set the environment variables: `setx VTK_DIR "c:/Program Files/VTK/lib/cmake/vtk-7.0"`;
  * FLANN library
-   * get the latest sources `git clone git://github.com/mariusmuja/flann.git`
-   * then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DBUILD_CUDA_LIB=On -DBUILD_MATLAB_BINDINGS=Off -DBUILD_PYTHON_BINDINGS=Off -DBUILD_EXAMPLES=Off -DBUILD_TESTS=Off -DBUILD_DOC=Off`
-   * run `cmake --build . --target install` and then `cmake --build . --target install --config release` to build and install the library in both debug and release modes.
+   * get the latest sources `git clone git://github.com/mariusmuja/flann.git`;
+   * set up the project `mkdir build & cd build & cmake .. -G "Visual Studio 14 2015 Win64" -DBUILD_CUDA_LIB=On -DBUILD_MATLAB_BINDINGS=Off -DBUILD_PYTHON_BINDINGS=Off -DBUILD_EXAMPLES=Off -DBUILD_TESTS=Off -DBUILD_DOC=Off`
+   * run `cmake --build . --target install & cmake --build . --target install --config release` to build and install the library in both debug and release modes.
  * PCL
-   * get the latest sources `git clone https://github.com/PointCloudLibrary/pcl.git`
-   * download sources and then `mkdir build`, `cd build`, `cmake .. -G "Visual Studio 14 2015 Win64" -DBUILD_OPENNI2=On -DBUILD_DAVIDSDK=Off`.
+   * get the latest sources `git clone https://github.com/PointCloudLibrary/pcl.git`;
+   * download sources and then `mkdir build & cd build & cmake .. -G "Visual Studio 14 2015 Win64" -DBUILD_OPENNI2=On -DBUILD_DAVIDSDK=Off`.
    * OpenNI prevents the newer versions of VS to be used. A quick and dirty trick is to comment out the forward compatibility check in 'OpenNI/Include/XnPlatform.h' file:
    ```
 		//#if _MSC_VER > 1600 // After MSVC8 (2010)
 		//	#error Xiron Platform Abstraction Layer - Win32 - Microsoft Visual Studio versions above 2010 (10.0) are not supported!
 		//#endif
    ```
-   * run `cmake --build . --target install` and then `cmake --build . --target install --config release` to build and install the library in both debug and release modes.
+   * run `cmake --build . --target install & cmake --build . --target install --config release` to build and install the library in both debug and release modes.
    * add `c:/Program Files/PCL/bin` to the system path.
 ## Other setups
 ### Windows 10, VS 2013
