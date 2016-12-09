@@ -22,7 +22,7 @@
    * run `cmake --build . --target install & cmake --build . --target install --config release` to build and install the library in both debug and release modes.
  * PCL
    * get the latest sources `git clone https://github.com/PointCloudLibrary/pcl.git`;
-   * download sources and then `mkdir build & cd build & cmake .. -G "Visual Studio 14 2015 Win64" -DBUILD_OPENNI2=On -DBUILD_DAVIDSDK=Off`.
+   * download sources and then `mkdir build & cd build & cmake .. -G "Visual Studio 14 2015 Win64" -DBUILD_OPENNI2=On`.
    * OpenNI prevents the newer versions of VS to be used. A quick and dirty trick is to comment out the forward compatibility check in 'OpenNI/Include/XnPlatform.h' file:
    ```
 		//#if _MSC_VER > 1600 // After MSVC8 (2010)
